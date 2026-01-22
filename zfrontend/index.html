@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Animal Cart</h2>
+    <ul>
+        <li onclick="showSection('welcome')">Home</li>
+        <li onclick="showSection('user')">Create User</li>
+        <li onclick="showSection('order')">Create Order</li>
+        <li onclick="showSection('payment')">Make Payment</li>
+        <li onclick="showSection('track')">Track Order</li>
+    </ul>
+</nav>
+
+<!-- WELCOME -->
+<section id="welcome" class="section active">
+    
+    <h1 style="text-align: center;color: brown;">Welcome to Animal Cart</h1>
+    <img src="buffalo.jpg" alt="Buffalo" style="display: block; margin: 0 auto;">
+    <p style="text-align: center;">purchase the buffalos and gain profits </p>
+</section>
+
+<!-- CREATE USER -->
+<section id="user" class="section">
+    <h2>Create User</h2>
+    <input id="userId" placeholder="User ID">
+    <input id="username" placeholder="Username">
+    <input id="phone" placeholder="Phone">
+    <input id="address" placeholder="Address">
+    <button onclick="createUser()">Submit</button>
+    <div id="userMsg"></div>
+</section>
+
+<!-- CREATE ORDER -->
+<section id="order" class="section">
+    <h2>Create Order</h2>
+    <input id="orderId" placeholder="Order ID">
+    <input id="orderUserId" placeholder="User ID">
+    <input id="units" type="number" placeholder="Units">
+    <button onclick="createOrder()">Submit</button>
+    <div id="orderMsg"></div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment" class="section">
+    <h2>Make Payment</h2>
+    <input id="payOrderId" placeholder="Order ID">
+    <input id="amount" type="number" placeholder="Amount">
+    <button onclick="makePayment()">Pay</button>
+    <div id="payMsg"></div>
+</section>
+
+<!-- TRACK ORDER -->
+<!-- <section id="track" class="section">
+    <h2>Track Order</h2>
+    <input id="trackOrderId" placeholder="Order ID">
+    <button onclick="trackOrder()">Track</button>
+    <div id="statusMsg"></div>
+</section> -->
+
+
+<section id="track" class="section">
+    <h2>Track Order / Move Stage</h2>
+    <input id="trackOrderId" placeholder="Order ID">
+    <button onclick="trackOrder(event)">Track</button>
+    <div id="statusMsg"></div>
+</section>
+
+
+
+
+<script src="app.js"></script>
+</body>
+</html>

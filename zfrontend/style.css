@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #8bcb2c, #764ba2);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+nav {
+    background: rgb(185, 118, 118);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav li {
+    background: #7e5980;
+    color: rgb(240, 235, 235);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+nav li:hover {
+    background: #4a454e;
+}
+
+.section {
+    display: none;
+    background: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section.active {
+    display: block;
+}
+
+.buffalo {
+    font-size: 120px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #616472;
+    color: rgb(101, 77, 77);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #908c94;
+}
+
+.message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.success { background: #4a594e; }
+.error { background: #796264; }
+.info { background: #5f7579; }
+
+.loading {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 3px solid #644f4f;
+    border-top: 3px solid #333;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
